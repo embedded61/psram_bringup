@@ -92,6 +92,7 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
+  LOG_INFO("HYPERRAM", "GPIO ready");
   MX_OCTOSPI1_Init();
   /* USER CODE BEGIN 2 */
   MX_UART5_Init();
